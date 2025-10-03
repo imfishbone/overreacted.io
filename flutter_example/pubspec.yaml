@@ -1,0 +1,53 @@
+name: flutter_example
+description: A Flutter example project demonstrating the development workflow.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI相关
+  cupertino_icons: ^1.0.2
+  flutter_screenutil: ^5.9.0
+  cached_network_image: ^3.3.0
+  
+  # 状态管理
+  provider: ^6.1.0
+  
+  # 网络请求
+  http: ^1.1.0
+  dio: ^5.3.0
+  
+  # 本地存储
+  shared_preferences: ^2.2.0
+  
+  # 工具类
+  intl: ^0.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # 资源文件
+  assets:
+    - assets/images/
+    - assets/icons/
+  
+  # 字体
+  fonts:
+    - family: CustomFont
+      fonts:
+        - asset: assets/fonts/CustomFont-Regular.ttf
+        - asset: assets/fonts/CustomFont-Bold.ttf
+          weight: 700
